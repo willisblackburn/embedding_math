@@ -7,7 +7,7 @@ A command-line utility for generating/analyzing embedding vectors and performing
 1.  **Install Python 3** (if not already installed).
 2.  **Create a virtual environment**:
     ```bash
-    python3 -m venv .venv
+    python3 -m venv .venv [--prompt ...]
     ```
 3.  **Activate the virtual environment**:
     ```bash
